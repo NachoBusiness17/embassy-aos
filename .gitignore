@@ -1,0 +1,8 @@
+# Never ship these
+.env
+*.pem
+*.key
+secrets*
+*.log
+__pycache__/
+.pytest_cache/
